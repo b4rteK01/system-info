@@ -119,7 +119,7 @@ backend_tool_map = {
 }
 
 project_path = Path(__file__).resolve().parent.parent   #sciezka do platformy = sciezka bezwzgl. do main.py -> /src -> /platforma
-log_path = project_path / "data/collector.log"
+log_path = project_path / "reports/collector.log"
 log_path.parent.mkdir(parents=True, exist_ok=True)
 
 #logging

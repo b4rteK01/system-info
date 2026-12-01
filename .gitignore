@@ -1,8 +1,8 @@
 #collector output & logs
 /data/
-*.log
 *.json
-
+/reports/
+*.log
 #python cache
 __pycache__/
 *.py[cod]
