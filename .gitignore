@@ -1,0 +1,12 @@
+#collector output & logs
+/data/
+*.log
+*.json
+
+#python cache
+__pycache__/
+*.py[cod]
+
+#virtualenv
+.venv/
+venv/
