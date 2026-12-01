@@ -866,6 +866,8 @@ def collect_routes(quiet=False):
 
     return routes
 
+#------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 #saving
 def save_sys_info(output, report, quiet=False):
     # Lokalizacja katalogu głównego projektu
