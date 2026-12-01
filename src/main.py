@@ -119,7 +119,7 @@ backend_tool_map = {
 }
 
 project_path = Path(__file__).resolve().parent.parent   #sciezka do platformy = sciezka bezwzgl. do main.py -> /src -> /platforma
-log_path = project_path / "reports/collector.log"
+log_path = project_path / "logs/collector.log"
 log_path.parent.mkdir(parents=True, exist_ok=True)
 
 #logging
@@ -900,7 +900,7 @@ parser = argparse.ArgumentParser(description="platform system collector")
 parser.add_argument(
         "-o",
         "--output",
-        default="data/system_info.json",
+        default="reports/system_info.json",
         help="Path to output JSON file"
 )
 parser.add_argument(
