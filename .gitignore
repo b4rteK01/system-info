@@ -1,12 +1,22 @@
 #collector output & logs
 /data/
-*.json
 /reports/
-*.log
+/logs/
 #python cache
 __pycache__/
 *.py[cod]
+*.egg-info/
 
 #virtualenv
 .venv/
 venv/
+
+#ide
+.idea/
+.vscode/
+
+#
+pyproject.toml
+
+main.py
+platform_info.py
