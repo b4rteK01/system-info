@@ -874,7 +874,7 @@ def save_sys_info(output, report, quiet=False):
     #project_path = Path(__file__).resolve().parent.parent   #sciezka do platformy = sciezka bezwzgl. do main.py -> /src -> /platforma
 
     # Docelowy plik JSON
-    output_path = project_path / output                     #sciezka zapisu = sciezka do platformy + data/system_info.json
+    output_path = project_path / output                      #sciezka zapisu = sciezka do platformy + data/system_info.json
 
     # Utworzenie katalogu docelowego
     #output_path.parent.mkdir(parents=True, exist_ok=True)   #jezeli katalog docelowy nie istnieje, tutaj zostaje utworzony w katalogu nadrzędnym
@@ -900,7 +900,7 @@ parser = argparse.ArgumentParser(description="platform system collector")
 parser.add_argument(
         "-o",
         "--output",
-        default="data/system_info.json",
+        default="reports/system_info.json",
         help="Path to output JSON file"
 )
 parser.add_argument(
